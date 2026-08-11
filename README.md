@@ -10,25 +10,26 @@ went wrong. That, secure defaults, and real test suites are most of what I'm opt
 
 ## Projects
 
-**[Grocery Sense](https://github.com/DanVano/Grocery_Sense)** — .NET 10 / MAUI Blazor Hybrid app
-for Android and iOS. Scans grocery receipts, learns what you normally pay, matches flyer deals
-against your list, and plans a shopping trip and a week of meals around what's actually on sale.
-No accounts and no server of mine in the middle. Azure Document Intelligence for OCR, SQLite with
-a hand-written migration ledger, fuzzy product matching, decimal-safe money handling end to end,
-and an xUnit suite that runs on every push. It's a full C# port of a
+**[Grocery Sense](https://github.com/DanVano/Grocery_Sense)** is a .NET 10 / MAUI Blazor Hybrid
+app for Android and iOS. It scans grocery receipts, learns what you normally pay, matches flyer
+deals against your list, and plans a shopping trip and a week of meals around what's actually on
+sale. No accounts and no server of mine in the middle. Azure Document Intelligence for OCR, SQLite
+with a hand-written migration ledger, fuzzy product matching, decimal-safe money handling end to
+end, and an xUnit suite that runs on every push. It's a full C# port of a
 [Python/Tkinter prototype](https://github.com/DanVano/Grocery_Sense_prototype_python) I built
 first.
 
-**WinRxUpdate** *(work, private)* — Internal .NET platform I designed and built as sole developer.
-Updates pharmacy software across every machine at 15 client sites from one internet-facing
-dashboard, instead of a technician touching each machine after hours. Three tiers, mutual TLS with
-certificate pinning, SHA-256 signed artifacts, Native AOT services, and 540+ automated tests
-gating the publish. In production. Employer-owned, so it's described here and not linked.
+**WinRxUpdate** *(work, private)* is an internal .NET platform I designed and built as sole
+developer. It updates pharmacy software across every machine at 15 client sites from one
+internet-facing dashboard, instead of a technician touching each machine after hours. Three tiers,
+mutual TLS with certificate pinning, SHA-256 signed artifacts, Native AOT services, and 540+
+automated tests gating the publish. In production. Employer-owned, so it's described here and not
+linked.
 
-**[AudioProgram](https://github.com/DanVano/AudioProgram)** — Python/PyQt6 desktop app that turns
-a Shazam export into a clean, tagged MP3 library. Downloads land in staging for review before
-anything touches the real library, every rename and move goes into an append-only undo ledger,
-file replacement is atomic, and 200+ tests run in CI.
+**[AudioProgram](https://github.com/DanVano/AudioProgram)** is a Python/PyQt6 desktop app that
+turns a Shazam export into a clean, tagged MP3 library. Downloads land in staging for review
+before anything touches the real library, every rename and move goes into an append-only undo
+ledger, file replacement is atomic, and 240+ tests run in CI.
 
 ## Systems work you can't see on this profile
 
