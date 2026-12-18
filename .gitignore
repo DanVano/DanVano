@@ -1,0 +1,6 @@
+# Private working files: never publish (resumes hold phone number; notes describe employer code)
+resumee/
+Notes/
+*.zip
+# Portfolio site is its own repo
+DanVano.github.io/

@@ -1,10 +1,11 @@
 # Hi, I'm Daniel
 
-Software developer in Vancouver, British Columbia, with an IT and infrastructure background. I
-build C#/.NET systems, mobile apps, and Python tools, mostly for problems I ran into first as the
-person supporting the software.
+IT support specialist and AI-assisted developer in Vancouver, British Columbia. I plan C#/.NET
+systems, mobile apps, and Python tools, mostly for problems I ran into first as the person
+supporting the software. Claude Code and Codex write most of the code; I write the plan, test
+every release, and support what ships.
 
-The thing I care most about in my own code is that it fails loudly. A program that turns an error
+The thing I care most about in what I ship is that it fails loudly. A program that turns an error
 into an empty result will quietly poison your data, so I would rather it stop and tell you what
 went wrong. That, secure defaults, and real test suites are most of what I'm optimizing for.
 
@@ -12,13 +13,14 @@ went wrong. That, secure defaults, and real test suites are most of what I'm opt
 
 ## Work projects
 
-Built at Alttek, an IT services company for health care in Western Canada. The source is private, so these link to my
+Built at Pharmolution Systems for its sister company Alttek, an IT services company for health care in Western Canada. The source is private, so these link to my
 portfolio instead.
 
 - **[WinRxUpdate](https://danvano.github.io/projects/winrxupdate/)** updates pharmacy dispensing
   software on every workstation at every site from one dashboard, instead of a technician remoting
   into each PC after hours. Three tiers over mutual TLS with its own PKI, signed packages, Native AOT
-  services and 906 automated tests. Lead developer, in a live beta.
+  services and 906 automated tests. Sole developer. Live at 18 pharmacies, where a release now
+  takes 5 to 8 minutes to schedule and check.
 - **[Pharmacy Cold-Chain Compliance Platform](https://danvano.github.io/projects/pharmacy-compliance/)**
   records fridge and freezer temperatures from wireless sensors, escalates alerts until staff
   respond, and turns daily reviews into signed monthly PDF logs. Blazor, PostgreSQL and offline-first
@@ -46,7 +48,8 @@ portfolio instead.
   [Python prototype](https://github.com/DanVano/Grocery_Sense_prototype_python) I built first,
   which has 740 tests of its own.
 - **[AudioProgram](https://github.com/DanVano/AudioProgram)** is a Python/PyQt6 desktop app that
-  turns a Shazam export into a clean, tagged MP3 library. Downloads land in staging for review
+  turns a Shazam export into a clean, tagged MP3 library. I hand-coded the early versions; later
+  ones are AI-assisted. Downloads land in staging for review
   before anything touches the real library, every rename and move goes into an append-only undo
   ledger, file replacement is atomic, and 240+ tests run in CI.
 
